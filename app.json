@@ -1,0 +1,24 @@
+{
+  "name": "Pizza Delivery",
+  "description": "Pedido de pizza con seguimiento en tiempo real entre cliente y cocina.",
+  "keywords": [
+    "relay",
+    "pedido",
+    "tiempo-real"
+  ],
+  "website": "https://io.coderic.net/pizza-delivery/",
+  "repository": "https://github.com/Coderic/pizza-delivery",
+  "success_url": "/",
+  "formation": {
+    "web": {
+      "quantity": 1,
+      "size": "basic"
+    }
+  },
+  "buildpacks": [
+    {
+      "url": "heroku/nodejs"
+    }
+  ],
+  "stack": "heroku-24"
+}
